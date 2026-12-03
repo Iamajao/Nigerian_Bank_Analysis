@@ -1,4 +1,4 @@
-﻿# Nigerian_Bank_Analysis
+
 # Nigerian Bank Transactions Analysis
 
 A data cleaning and analysis project on a raw transactions export from a Nigerian retail bank. The goal is to clean the data and give an operations team a clear view of **which states drive transaction volume** and **which channels customers use most and spend the most through**.
